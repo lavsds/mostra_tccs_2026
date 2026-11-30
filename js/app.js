@@ -77,17 +77,20 @@ function integranteCard(integrante) {
 }
 
 function demonstracao(projeto) {
+  const banner = String(projeto.banner || '').trim();
+  const pitch = String(projeto.pitch || '').trim();
   const prints = Array.isArray(projeto.prints) ? projeto.prints.filter(Boolean) : [];
   const video = String(projeto.video || '').trim();
   const link = /^https:\/\//i.test(video)
-    ? `<a class="link-arrow video-link" href="${escapar(video)}" target="_blank" rel="noopener noreferrer">Assistir à demonstração ↗</a>` : '';
+    ? `<a class="link-arrow video-link" href="${escapar(video)}" target="_blank" rel="noopener noreferrer">Assistir à demonstração no YouTube ↗</a>` : '';
 
-  // Não exibe uma seção vazia quando não há prints ou vídeo fornecidos.
-  if (!prints.length && !link) return '';
+  if (!banner && !pitch && !prints.length && !link) return '';
 
   return `<section class="section container detail-demonstration">
-    <div class="section-heading"><div><p class="eyebrow">GALERIA</p><h2>O sistema em imagens<span class="accent">.</span></h2></div></div>
+    <div class="section-heading"><div><p class="eyebrow">MATERIAIS DO PROJETO</p><h2>Banner e apresentação<span class="accent">.</span></h2></div></div>
+    ${banner ? `<div class="project-banner-wrap"><img class="project-banner" src="${escapar(banner)}" alt="Banner de apresentação do projeto ${escapar(projeto.nome)}" loading="lazy"><a class="banner-download" href="${escapar(banner)}" download>Baixar banner ↗</a></div>` : ''}
     ${prints.length ? `<div class="screen-grid">${prints.map((foto, indice) => imagem(foto, `Tela ${indice + 1} do ${projeto.nome}`, 'screen-image', `Tela ${indice + 1}`)).join('')}</div>` : ''}
+    ${pitch ? `<div class="pitch-block"><div class="pitch-heading"><div><p class="eyebrow">PITCH</p><h3>Conheça a apresentação da equipe</h3></div></div><video class="project-pitch" controls preload="metadata" playsinline aria-label="Pitch do projeto ${escapar(projeto.nome)}"><source src="${escapar(pitch)}" type="video/mp4">Seu navegador não suporta a reprodução de vídeo.</video></div>` : ''}
     ${link}
   </section>`;
 }

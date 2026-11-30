@@ -23,6 +23,8 @@ window.DADOS_SITE = {
   "projetos": [
     {
       "id": "lumi",
+      "banner": "assets/midia/turma-b/lumi-banner.png",
+      "pitch": "assets/midia/turma-b/lumi-pitch.mp4",
       "numero": "01",
       "nome": "Lumi",
       "nomeCompleto": "Sistema para gestão de sala de leitura e experiência do leitor",
@@ -76,6 +78,8 @@ window.DADOS_SITE = {
     },
     {
       "id": "homelink",
+      "banner": "assets/midia/turma-b/homelink-banner.png",
+      "pitch": "assets/midia/turma-b/homelink-pitch.mp4",
       "numero": "02",
       "nome": "HomeLink",
       "nomeCompleto": "Sistema de Marketplace Imobiliário Digital",
@@ -127,6 +131,8 @@ window.DADOS_SITE = {
     },
     {
       "id": "condex",
+      "banner": "assets/midia/turma-b/condex-banner.png",
+      "pitch": "assets/midia/turma-b/condex-pitch.mp4",
       "numero": "03",
       "nome": "CONDEX",
       "nomeCompleto": "Sistema de Comunicação e Gestão Condominial",
@@ -180,6 +186,8 @@ window.DADOS_SITE = {
     },
     {
       "id": "imobcontrol",
+      "banner": "assets/midia/turma-b/imobcontrol-banner.png",
+      "pitch": "assets/midia/turma-b/imobcontrol-pitch.mp4",
       "numero": "04",
       "nome": "ImobControl",
       "nomeCompleto": "ImobControl Imobiliária Garcia",
