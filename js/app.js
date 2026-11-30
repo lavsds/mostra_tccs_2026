@@ -76,24 +76,68 @@ function integranteCard(integrante) {
   </article>`;
 }
 
+
 function demonstracao(projeto) {
+  const prints = Array.isArray(projeto.prints)
+    ? projeto.prints.filter(Boolean)
+    : [];
   const banner = String(projeto.banner || '').trim();
   const pitch = String(projeto.pitch || '').trim();
-  const prints = Array.isArray(projeto.prints) ? projeto.prints.filter(Boolean) : [];
-  const video = String(projeto.video || '').trim();
-  const link = /^https:\/\//i.test(video)
-    ? `<a class="link-arrow video-link" href="${escapar(video)}" target="_blank" rel="noopener noreferrer">Assistir à demonstração no YouTube ↗</a>` : '';
+  const youtube = /^https?:\/\/(?:www\.)?(?:youtube\.com\/embed\/|youtube-nocookie\.com\/embed\/)/i.test(pitch);
+  const mp4 = /\.(mp4)(?:$|[?#])/i.test(pitch);
+  const video = youtube
+    ? `<div class="pitch-video">
+        <iframe
+          src="${escapar(pitch)}"
+          title="Apresentação do projeto ${escapar(projeto.nome)}"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>`
+    : mp4
+      ? `<div class="pitch-video">
+          <video controls preload="metadata" playsinline aria-label="Apresentação do projeto ${escapar(projeto.nome)}">
+            <source src="${escapar(pitch)}" type="video/mp4">
+            Seu navegador não suporta a reprodução de vídeo.
+          </video>
+        </div>`
+      : '';
 
-  if (!banner && !pitch && !prints.length && !link) return '';
+  if (!prints.length && !banner && !video) return '';
 
   return `<section class="section container detail-demonstration">
-    <div class="section-heading"><div><p class="eyebrow">MATERIAIS DO PROJETO</p><h2>Banner e apresentação<span class="accent">.</span></h2></div></div>
-    ${banner ? `<div class="project-banner-wrap"><img class="project-banner" src="${escapar(banner)}" alt="Banner de apresentação do projeto ${escapar(projeto.nome)}" loading="lazy"><a class="banner-download" href="${escapar(banner)}" download>Baixar banner ↗</a></div>` : ''}
-    ${prints.length ? `<div class="screen-grid">${prints.map((foto, indice) => imagem(foto, `Tela ${indice + 1} do ${projeto.nome}`, 'screen-image', `Tela ${indice + 1}`)).join('')}</div>` : ''}
-    ${pitch ? `<div class="pitch-block"><div class="pitch-heading"><div><p class="eyebrow">PITCH</p><h3>Conheça a apresentação da equipe</h3></div></div><video class="project-pitch" controls preload="metadata" playsinline aria-label="Pitch do projeto ${escapar(projeto.nome)}"><source src="${escapar(pitch)}" type="video/mp4">Seu navegador não suporta a reprodução de vídeo.</video></div>` : ''}
-    ${link}
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">APRESENTAÇÃO</p>
+        <h2>Banner e apresentação<span class="accent">.</span></h2>
+      </div>
+    </div>
+    ${banner ? `
+      <div class="project-banner">
+        <img
+          src="${escapar(banner)}"
+          alt="Banner do projeto ${escapar(projeto.nome)}"
+          loading="lazy">
+      </div>
+    ` : ''}
+    ${video}
+    ${prints.length
+      ? `<div class="screen-grid">
+          ${prints.map((foto, indice) =>
+            imagem(
+              foto,
+              `Tela ${indice + 1} do ${projeto.nome}`,
+              'screen-image',
+              `Tela ${indice + 1}`
+            )
+          ).join('')}
+        </div>`
+      : ''}
   </section>`;
 }
+
 
 function introducaoProjeto(projeto) {
   const paragrafos = Array.isArray(projeto.introducao) ? projeto.introducao : [projeto.introducao];

@@ -24,7 +24,7 @@ window.DADOS_SITE = {
     {
       "id": "lumi",
       "banner": "assets/midia/turma-b/lumi-banner.png",
-      "pitch": "assets/midia/turma-b/lumi-pitch.mp4",
+      "pitch": "https://www.youtube.com/embed/DbvJXcjgdsw",
       "numero": "01",
       "nome": "Lumi",
       "nomeCompleto": "Sistema para gestão de sala de leitura e experiência do leitor",
@@ -79,7 +79,7 @@ window.DADOS_SITE = {
     {
       "id": "homelink",
       "banner": "assets/midia/turma-b/homelink-banner.png",
-      "pitch": "assets/midia/turma-b/homelink-pitch.mp4",
+      "pitch": "https://www.youtube.com/embed/rUtH85HQSk0",
       "numero": "02",
       "nome": "HomeLink",
       "nomeCompleto": "Sistema de Marketplace Imobiliário Digital",
@@ -180,14 +180,14 @@ window.DADOS_SITE = {
           "foto": "assets/img/projetos/condex/integrantes/murilo.webp",
           "posicaoFoto": "50% 16%",
           "zoomFoto": 1.14,
-          "funcao": "Desenvolvedor Full Stack"
+          "funcao": "Líder e Desenvolvedor Full Stack"
         }
       ]
     },
     {
       "id": "imobcontrol",
       "banner": "assets/midia/turma-b/imobcontrol-banner.png",
-      "pitch": "assets/midia/turma-b/imobcontrol-pitch.mp4",
+      "pitch": "https://www.youtube.com/embed/li36VsF81E0",
       "numero": "04",
       "nome": "ImobControl",
       "nomeCompleto": "ImobControl Imobiliária Garcia",
