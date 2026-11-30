@@ -115,11 +115,13 @@ function demonstracao(projeto) {
       </div>
     </div>
     ${banner ? `
-      <div class="project-banner">
+      <div class="project-banner-wrap">
         <img
+          class="project-banner"
           src="${escapar(banner)}"
           alt="Banner do projeto ${escapar(projeto.nome)}"
           loading="lazy">
+        <a class="banner-download" href="${escapar(banner)}" download>Baixar banner ↗</a>
       </div>
     ` : ''}
     ${video}

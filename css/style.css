@@ -263,17 +263,3 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
   height: 100%;
   border: 0;
 }
-
-.project-banner {
-  width: 100%;
-  max-width: 960px;
-  margin: 24px auto;
-}
-
-.project-banner img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 14px;
-  object-fit: contain;
-}

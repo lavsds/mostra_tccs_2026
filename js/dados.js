@@ -132,7 +132,7 @@ window.DADOS_SITE = {
     {
       "id": "condex",
       "banner": "assets/midia/turma-b/condex-banner.png",
-      "pitch": "assets/midia/turma-b/condex-pitch.mp4",
+      "pitch": "https://www.youtube.com/embed/t5LV42k-9GM",
       "numero": "03",
       "nome": "CONDEX",
       "nomeCompleto": "Sistema de Comunicação e Gestão Condominial",
