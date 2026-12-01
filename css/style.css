@@ -66,9 +66,9 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .tone-condex { background: #e7f1fb; }
 .tone-imobcontrol { background: #e7f2e7; }
 .tone-coopera { background: #eaf2eb; }
-.tone-eyesight { background: #11132f; }
+.tone-eyesight { background: #181245; } /*#11132f*/
 .tone-bevion { background: #edf5eb; }
-.tone-decibells { background: #241d31; }
+.tone-decibells { background: #241d31; } /*#241d31*/
 .cover-label { position: absolute; top: 18px; left: 23px; z-index: 1; color: #607c6a; font-size: 10px; font-weight: 800; letter-spacing: .11em; }
 .project-card-content { padding: 22px 25px 23px; }
 .project-card-content h3 { font-size: 25px; letter-spacing: -.04em; margin-bottom: 6px; }
@@ -84,7 +84,12 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .logo-plate--condex { width: 158px; height: 142px; padding: 2px; background: #fff; }
 .logo-plate--imobcontrol { width: min(86%, 358px); height: 116px; padding: 12px; background: #f7f7f7; }
 .logo-plate--coopera { width: min(82%, 345px); height: 133px; padding: 8px 16px; background: #fff; }
-.logo-plate--eyesight { width: min(82%, 345px); height: 133px; padding: 8px 16px; background: #fff; }
+.logo-plate--eyesight {
+  width: min(90%, 430px);
+  height: 145px;
+  padding: 8px 16px;
+  background: #0B0336;
+}
 .logo-plate--bevion { width: min(82%, 345px); height: 133px; padding: 8px 16px; background: #fff; }
 .logo-plate--decibells { width: min(82%, 345px); height: 133px; padding: 12px 18px; background: #111019; }
 .logo-fallback { color: #3f5361; font-weight: 800; font-size: 23px; text-align: center; }
@@ -144,7 +149,8 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .detail-intro .logo-plate--condex { background: #fff; }
 .detail-intro .logo-plate--imobcontrol { background: #f7f7f7; }
 .detail-intro .logo-plate--homelink { background: #26323d; }
-.detail-intro .logo-plate--coopera, .detail-intro .logo-plate--eyesight, .detail-intro .logo-plate--bevion { background: #fff; }
+.detail-intro .logo-plate--coopera, .detail-intro .logo-plate--bevion { background: #fff; }
+.detail-intro .logo-plate--eyesight { background: #0B0336; }
 .detail-intro .logo-plate--decibells { background: #111019; }
 .detail-description { padding-block: 58px 60px; background: var(--surface); border-block: 1px solid var(--line); }
 .detail-text-grid { display: grid; grid-template-columns: minmax(170px,.8fr) minmax(0,1.8fr); gap: 60px; }

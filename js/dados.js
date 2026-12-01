@@ -249,7 +249,7 @@ window.DADOS_SITE = {
         "O CooPera é um software multiplataforma (Web e Mobile) desenvolvido para centralizar e otimizar a gestão de equipes, tarefas, reuniões e jornada de trabalho no ambiente corporativo. Por meio de um painel interativo em formato de agenda, o sistema organiza prioridades diárias e estimula o engajamento com gamificação opcional por metas.",
         "A solução integra Ponto Eletrônico auditável por biometria e geolocalização (raio de 50 metros da sede), chat interno em tempo real com compartilhamento de arquivos e monitoramento anônimo de bem-estar e saúde ocupacional, promovendo maior transparência, comunicação e produtividade nas empresas."
       ],
-      "logo": "assets/img/projetos/coopera/logo.webp",
+      "logo": "assets/img/projetos/coopera/logo.png",
       "cor": "coopera",
       "prints": [],
       "video": "",
@@ -297,33 +297,40 @@ window.DADOS_SITE = {
         "Entre seus principais recursos estão o assistente de Inteligência Artificial Argos IA, a geração de relatórios, a exportação de dados em CSV, os resumos semanais, os alertas por e-mail e o modo demonstração com dados fictícios. O sistema também utiliza mecanismos de autenticação, autorização OAuth, proteção de dados e medidas de segurança para garantir maior confiabilidade aos usuários.",
         "Esta documentação apresenta os requisitos, as tecnologias, a arquitetura, o banco de dados, as medidas de segurança e o funcionamento das principais telas do Eyesight. Seu objetivo é servir como referência para a utilização, manutenção e compreensão do sistema."
       ],
-      "logo": "assets/img/projetos/eyesight/logo.webp",
+      "logo": "assets/img/projetos/eyesight/logo.jpeg",
       "cor": "eyesight",
       "prints": [],
       "video": "",
       "integrantes": [
         {
           "nome": "Davi Pavam Scavassa",
+          "funcao": "Líder e Diário de Bordo",
           "email": "scavassadavi01@gmail.com",
-          "foto": "assets/img/projetos/eyesight/integrantes/davi-scavassa.webp"
+          "foto": "assets/img/projetos/eyesight/integrantes/davi-scavassa.webp",
+          "posicaoFoto": "50% 20%"
         },
         {
           "nome": "Gabriel Oliveira de Lima",
+          "funcao": "Desenvolvedor Back-End",
           "email": "gabriellimaelg@gmail.com",
-          "foto": "assets/img/projetos/eyesight/integrantes/gabriel-oliveira.webp"
+          "foto": "assets/img/projetos/eyesight/integrantes/gabriel-oliveira.webp",
+          "posicaoFoto": "50% 70%"
         },
         {
           "nome": "Clara Costa do Vau",
+          "funcao": "Desenvolvedora Front-End",
           "email": "claracvau@gmail.com",
           "foto": "assets/img/projetos/eyesight/integrantes/clara-costa.webp"
         },
         {
           "nome": "Felipe Branchini Rodrigues",
+          "funcao": "Banco de Dados",
           "email": "branchinifeliperod@gmail.com",
           "foto": "assets/img/projetos/eyesight/integrantes/felipe-branchini.webp"
         },
         {
           "nome": "Enrico Fedel Outeiro Pinto",
+          "funcao": "Documentação",
           "email": "enricofede01@gmail.com",
           "foto": "assets/img/projetos/eyesight/integrantes/enrico-fedel.webp"
         }
@@ -333,7 +340,7 @@ window.DADOS_SITE = {
       "id": "bevion",
       "turma": "A",
       "orientador": "Emerson Rodrigo Baião",
-      "banner": "assets/midia/turma-a/bevion-banner.webp",
+      "banner": "assets/midia/turma-a/bevion-banner.png",
       "pitch": "https://www.youtube.com/embed/xxhkNZa1aAg",
       "numero": "03",
       "nome": "BeVion",
@@ -343,7 +350,7 @@ window.DADOS_SITE = {
         "O BeVion é uma extensão de navegador desenvolvida para otimizar o gerenciamento de anúncios digitais por meio de um ambiente prático e integrado. O sistema reúne análise de desempenho, desenvolvimento de estratégias, chat interativo e controle de campanhas, permitindo que os usuários identifiquem seus melhores anúncios em diversas plataformas e tomem decisões mais assertivas.",
         "A proposta do software é oferecer uma experiência simples e visualmente limpa, centralizando informações relevantes sobre métricas de campanhas e recursos de otimização. A extensão organiza o fluxo entre a visualização de dados, a interação com o chat para a definição de estratégias e a execução de comandos diretos para pausar ou retomar anúncios, garantindo maior controle, agilidade e eficiência na gestão de marketing digital."
       ],
-      "logo": "assets/img/projetos/bevion/logo.webp",
+      "logo": "assets/img/projetos/bevion/logo.png",
       "cor": "bevion",
       "prints": [],
       "video": "",
@@ -397,27 +404,27 @@ window.DADOS_SITE = {
         {
           "nome": "Caio Gomes dos Santos Lopes",
           "email": "caioglopes008@gmail.com",
-          "foto": "assets/img/projetos/decibells/integrantes/caio-gomes.webp"
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-tavares.webp"
         },
         {
           "nome": "Gabriel Aparecido de Almeida",
           "email": "gabrielapalmeida8@gmail.com",
-          "foto": "assets/img/projetos/decibells/integrantes/gabriel-aparecido.webp"
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-paschoali.webp"
         },
         {
           "nome": "Gabriel Henrique Paschoali",
           "email": "paschoaligabrielhenrique@gmail.com",
-          "foto": "assets/img/projetos/decibells/integrantes/gabriel-paschoali.webp"
+          "foto": "assets/img/projetos/decibells/integrantes/caio-gomes.webp"
         },
         {
           "nome": "Gabriel Tavares Mendonça",
           "email": "gabielmendonca@gmail.com",
-          "foto": "assets/img/projetos/decibells/integrantes/gabriel-tavares.webp"
+          "foto": "assets/img/projetos/decibells/integrantes/halley-santos.webp"
         },
         {
           "nome": "Halley Santos Luz",
           "email": "santosluzhalley@gmail.com",
-          "foto": "assets/img/projetos/decibells/integrantes/halley-santos.webp"
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-aparecido.webp"
         }
       ]
     }
