@@ -1,7 +1,6 @@
 /**
  * Informações da Mostra de TCCs 2026.
- * Edite a função no campo "funcao" de cada integrante.
- * Edite fotos e posições em "foto", "posicaoFoto" e "zoomFoto".
+ * Os projetos ficam identificados por turma e professor orientador.
  * Preserve os IDs dos projetos: são utilizados nas URLs.
  */
 window.DADOS_SITE = {
@@ -16,8 +15,7 @@ window.DADOS_SITE = {
   },
   "turma": {
     "serie": "3º ano",
-    "periodo": "Turma A (manhã)",
-    "grupo": "Grupo B",
+    "periodo": "Turmas A e B",
     "ano": "2026"
   },
   "projetos": [
@@ -74,7 +72,9 @@ window.DADOS_SITE = {
           "foto": "assets/img/projetos/lumi/integrantes/ramon.webp",
           "funcao": "Desenvolvedor"
         }
-      ]
+      ],
+      "turma": "B",
+      "orientador": "Rubens Castaldelli Carlos"
     },
     {
       "id": "homelink",
@@ -127,7 +127,9 @@ window.DADOS_SITE = {
           "foto": "assets/img/projetos/homelink/integrantes/thiago-bispo.webp",
           "funcao": "Documentação e Apresentação"
         }
-      ]
+      ],
+      "turma": "B",
+      "orientador": "Rubens Castaldelli Carlos"
     },
     {
       "id": "condex",
@@ -182,7 +184,9 @@ window.DADOS_SITE = {
           "zoomFoto": 1.14,
           "funcao": "Líder e Desenvolvedor Full Stack"
         }
-      ]
+      ],
+      "turma": "B",
+      "orientador": "Rubens Castaldelli Carlos"
     },
     {
       "id": "imobcontrol",
@@ -227,10 +231,207 @@ window.DADOS_SITE = {
           "foto": "assets/img/projetos/imobcontrol/integrantes/miguel-francisco.webp",
           "funcao": "Banco de Dados"
         }
+      ],
+      "turma": "B",
+      "orientador": "Rubens Castaldelli Carlos"
+    },
+    {
+      "id": "coopera",
+      "turma": "A",
+      "orientador": "Emerson Rodrigo Baião",
+      "banner": "assets/midia/turma-a/coopera-banner.webp",
+      "pitch": "https://www.youtube.com/embed/ASpAFL0oVfI",
+      "numero": "01",
+      "nome": "CooPera",
+      "nomeCompleto": "Plataforma de Gestão Corporativa",
+      "resumo": "Plataforma multiplataforma para organizar equipes, tarefas, reuniões, comunicação e jornada de trabalho.",
+      "introducao": [
+        "O CooPera é um software multiplataforma (Web e Mobile) desenvolvido para centralizar e otimizar a gestão de equipes, tarefas, reuniões e jornada de trabalho no ambiente corporativo. Por meio de um painel interativo em formato de agenda, o sistema organiza prioridades diárias e estimula o engajamento com gamificação opcional por metas.",
+        "A solução integra Ponto Eletrônico auditável por biometria e geolocalização (raio de 50 metros da sede), chat interno em tempo real com compartilhamento de arquivos e monitoramento anônimo de bem-estar e saúde ocupacional, promovendo maior transparência, comunicação e produtividade nas empresas."
+      ],
+      "logo": "assets/img/projetos/coopera/logo.webp",
+      "cor": "coopera",
+      "prints": [],
+      "video": "",
+      "integrantes": [
+        {
+          "nome": "Ivy Conti Rank",
+          "email": "ivyconti69@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/ivy-conti-rank.webp"
+        },
+        {
+          "nome": "Amadeu Turolla Cardoso Bragiatto",
+          "email": "amadeu.turolla7@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/amadeu-turolla.webp"
+        },
+        {
+          "nome": "Alanis Mendes Motta",
+          "email": "alanismendes.tt@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/alanis-mendes.webp"
+        },
+        {
+          "nome": "Pedro Henrique Yuuki Sinhor",
+          "email": "pedro.yuuki96@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/pedro-yuuki.webp"
+        },
+        {
+          "nome": "Beatriz Sochan Gomes",
+          "email": "sochanbia@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/beatriz-sochan.webp"
+        }
+      ]
+    },
+    {
+      "id": "eyesight",
+      "turma": "A",
+      "orientador": "Emerson Rodrigo Baião",
+      "banner": "assets/midia/turma-a/eyesight-banner.webp",
+      "pitch": "https://www.youtube.com/embed/30h1v3jfVMA",
+      "numero": "02",
+      "nome": "Eyesight",
+      "nomeCompleto": "Gestor de Métricas de Tráfego Digital",
+      "resumo": "Plataforma que reúne métricas de campanhas do Google Ads, Meta Ads e perfis profissionais do Instagram.",
+      "introducao": [
+        "O Eyesight – Gestor de Métricas de Tráfego é uma plataforma web desenvolvida para centralizar e facilitar o acompanhamento de campanhas digitais do Google Ads e Meta Ads, além de apresentar dados de perfis profissionais do Instagram. O sistema reúne métricas, gráficos, históricos e informações de diferentes plataformas em um único ambiente, permitindo uma visão mais organizada e integrada dos resultados.",
+        "A plataforma foi criada para auxiliar donos de pequenas empresas, profissionais de tráfego e agências na interpretação dos dados e na tomada de decisões. Além de exibir indicadores como custo, alcance, cliques e conversões, o Eyesight apresenta vereditos em linguagem simples, permite definir metas, acompanhar campanhas e gerar planos de ação.",
+        "Entre seus principais recursos estão o assistente de Inteligência Artificial Argos IA, a geração de relatórios, a exportação de dados em CSV, os resumos semanais, os alertas por e-mail e o modo demonstração com dados fictícios. O sistema também utiliza mecanismos de autenticação, autorização OAuth, proteção de dados e medidas de segurança para garantir maior confiabilidade aos usuários.",
+        "Esta documentação apresenta os requisitos, as tecnologias, a arquitetura, o banco de dados, as medidas de segurança e o funcionamento das principais telas do Eyesight. Seu objetivo é servir como referência para a utilização, manutenção e compreensão do sistema."
+      ],
+      "logo": "assets/img/projetos/eyesight/logo.webp",
+      "cor": "eyesight",
+      "prints": [],
+      "video": "",
+      "integrantes": [
+        {
+          "nome": "Davi Pavam Scavassa",
+          "email": "scavassadavi01@gmail.com",
+          "foto": "assets/img/projetos/eyesight/integrantes/davi-scavassa.webp"
+        },
+        {
+          "nome": "Gabriel Oliveira de Lima",
+          "email": "gabriellimaelg@gmail.com",
+          "foto": "assets/img/projetos/eyesight/integrantes/gabriel-oliveira.webp"
+        },
+        {
+          "nome": "Clara Costa do Vau",
+          "email": "claracvau@gmail.com",
+          "foto": "assets/img/projetos/eyesight/integrantes/clara-costa.webp"
+        },
+        {
+          "nome": "Felipe Branchini Rodrigues",
+          "email": "branchinifeliperod@gmail.com",
+          "foto": "assets/img/projetos/eyesight/integrantes/felipe-branchini.webp"
+        },
+        {
+          "nome": "Enrico Fedel Outeiro Pinto",
+          "email": "enricofede01@gmail.com",
+          "foto": "assets/img/projetos/eyesight/integrantes/enrico-fedel.webp"
+        }
+      ]
+    },
+    {
+      "id": "bevion",
+      "turma": "A",
+      "orientador": "Emerson Rodrigo Baião",
+      "banner": "assets/midia/turma-a/bevion-banner.webp",
+      "pitch": "https://www.youtube.com/embed/xxhkNZa1aAg",
+      "numero": "03",
+      "nome": "BeVion",
+      "nomeCompleto": "Copiloto de IA para Gestão de Campanhas de Anúncios",
+      "resumo": "Extensão de navegador com IA para analisar campanhas, desenvolver estratégias e apoiar a otimização de anúncios.",
+      "introducao": [
+        "O BeVion é uma extensão de navegador desenvolvida para otimizar o gerenciamento de anúncios digitais por meio de um ambiente prático e integrado. O sistema reúne análise de desempenho, desenvolvimento de estratégias, chat interativo e controle de campanhas, permitindo que os usuários identifiquem seus melhores anúncios em diversas plataformas e tomem decisões mais assertivas.",
+        "A proposta do software é oferecer uma experiência simples e visualmente limpa, centralizando informações relevantes sobre métricas de campanhas e recursos de otimização. A extensão organiza o fluxo entre a visualização de dados, a interação com o chat para a definição de estratégias e a execução de comandos diretos para pausar ou retomar anúncios, garantindo maior controle, agilidade e eficiência na gestão de marketing digital."
+      ],
+      "logo": "assets/img/projetos/bevion/logo.webp",
+      "cor": "bevion",
+      "prints": [],
+      "video": "",
+      "integrantes": [
+        {
+          "nome": "Felipe Amaral da Silva",
+          "funcao": "Designer",
+          "email": "felipeamaral123765@gmail.com",
+          "foto": "assets/img/projetos/bevion/integrantes/felipe-amaral.webp"
+        },
+        {
+          "nome": "Guilherme dos Santos Cunha",
+          "funcao": "Banco de Dados e Front-End",
+          "email": "guilhermecunha.dev@gmail.com",
+          "foto": "assets/img/projetos/bevion/integrantes/guilherme-cunha.webp"
+        },
+        {
+          "nome": "Heitor de Oliveira Santos Simoneti",
+          "funcao": "Documentação",
+          "email": "heitor.simoneti.7@gmail.com",
+          "foto": "assets/img/projetos/bevion/integrantes/heitor-simoneti.webp"
+        },
+        {
+          "nome": "Henrique Mares Martins",
+          "funcao": "Back-end e Banco de Dados",
+          "email": "henriquemaresmartins@gmail.com",
+          "foto": "assets/img/projetos/bevion/integrantes/henrique-mares.webp"
+        }
+      ]
+    },
+    {
+      "id": "decibells",
+      "turma": "A",
+      "orientador": "Emerson Rodrigo Baião",
+      "banner": "assets/midia/turma-a/decibells-banner.webp",
+      "pitch": "https://www.youtube.com/embed/w8ux32LNIBI",
+      "numero": "04",
+      "nome": "DECIBELLS",
+      "nomeCompleto": "Jogo digital roguelite de ação e ritmo",
+      "resumo": "Jogo em que o ritmo musical influencia o combate, combinando ação, precisão e progressão roguelite.",
+      "introducao": [
+        "DECIBELLS é um jogo roguelite que combina ação e ritmo, desafiando o jogador a enfrentar inimigos enquanto sincroniza seus ataques com a música. Ambientado em um cenário no qual o ritmo musical influencia diretamente o combate, o jogo oferece uma experiência dinâmica, em que precisão e tempo de reação são fundamentais para o sucesso.",
+        "Ao longo da partida, o jogador percorre diferentes andares compostos por salas geradas proceduralmente, enfrentando um mapa variado a cada execução. Durante essa jornada, é possível adquirir melhorias, itens e recursos que auxiliam na progressão, além de evoluir atributos que impactam diretamente o desempenho em combate.",
+        "Com mecânicas baseadas em ritmo e progressão características de jogos rogue-lite, DECIBELLS busca oferecer rejogabilidade e desafio constante, incentivando o jogador a aprimorar suas habilidades a cada nova tentativa."
+      ],
+      "logo": "assets/img/projetos/decibells/logo.webp",
+      "cor": "decibells",
+      "prints": [],
+      "video": "",
+      "integrantes": [
+        {
+          "nome": "Caio Gomes dos Santos Lopes",
+          "email": "caioglopes008@gmail.com",
+          "foto": "assets/img/projetos/decibells/integrantes/caio-gomes.webp"
+        },
+        {
+          "nome": "Gabriel Aparecido de Almeida",
+          "email": "gabrielapalmeida8@gmail.com",
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-aparecido.webp"
+        },
+        {
+          "nome": "Gabriel Henrique Paschoali",
+          "email": "paschoaligabrielhenrique@gmail.com",
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-paschoali.webp"
+        },
+        {
+          "nome": "Gabriel Tavares Mendonça",
+          "email": "gabielmendonca@gmail.com",
+          "foto": "assets/img/projetos/decibells/integrantes/gabriel-tavares.webp"
+        },
+        {
+          "nome": "Halley Santos Luz",
+          "email": "santosluzhalley@gmail.com",
+          "foto": "assets/img/projetos/decibells/integrantes/halley-santos.webp"
+        }
       ]
     }
   ],
   "coordenadora": {
     "nome": "Elaine Cristina de Almeida Zanin"
+  },
+  "orientadores": {
+    "A": {
+      "nome": "Emerson Rodrigo Baião",
+      "foto": "assets/img/orientador/emerson.webp"
+    },
+    "B": {
+      "nome": "Rubens Castaldelli Carlos"
+    }
   }
 };

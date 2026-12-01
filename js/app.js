@@ -39,7 +39,7 @@ function logoProjeto(projeto, contexto = 'card') {
 function projetoCard(projeto) {
   return `<a class="project-card" href="projeto.html?id=${encodeURIComponent(projeto.id)}" aria-label="Conhecer ${escapar(projeto.nome)}">
     <div class="project-cover tone-${escapar(projeto.cor)}">
-      <span class="cover-label">GRUPO ${escapar(projeto.numero)} <span aria-hidden="true">/</span> TCC 2026</span>
+      <span class="cover-label">TURMA ${escapar(projeto.turma)} · GRUPO ${escapar(projeto.numero)} <span aria-hidden="true">/</span> TCC 2026</span>
       ${logoProjeto(projeto)}
     </div>
     <div class="project-card-content">
@@ -52,8 +52,26 @@ function projetoCard(projeto) {
 
 function montarInicio() {
   document.getElementById('identificacao-turma').textContent =
-    `${dados.turma.serie} · ${dados.turma.periodo} · ${dados.turma.grupo} · ${dados.turma.ano}`;
-  document.getElementById('lista-projetos').innerHTML = dados.projetos.map(projetoCard).join('');
+    `${dados.turma.serie} · ${dados.turma.periodo} · ${dados.turma.ano}`;
+
+  const lista = document.getElementById('lista-projetos');
+  lista.innerHTML = ['A', 'B'].map((sigla) => {
+    const projetosDaTurma = dados.projetos.filter((projeto) => projeto.turma === sigla);
+    if (!projetosDaTurma.length) return '';
+    const turma = dados.orientadores?.[sigla] || {};
+    const orientador = turma.nome || projetosDaTurma[0].orientador || '';
+    return `<section class="turma-project-group" aria-label="Projetos da Turma ${sigla}">
+      <div class="turma-group-heading">
+        <div>
+          <p class="eyebrow">TRABALHOS DE CONCLUSÃO DE CURSO</p>
+          <h3>Turma ${sigla}<span class="accent">.</span></h3>
+        </div>
+        <p>Orientação: Prof. ${escapar(orientador)}</p>
+      </div>
+      <div class="project-grid">${projetosDaTurma.map(projetoCard).join('')}</div>
+    </section>`;
+  }).join('');
+
   document.getElementById('logo-ds').src = dados.curso.logo;
   document.getElementById('descricao-curso').textContent = dados.curso.descricao;
   document.getElementById('link-curso').href = dados.curso.siteOficial;
@@ -163,10 +181,11 @@ function montarProjeto() {
     <div class="container detail-nav"><a href="index.html#projetos">← Todos os projetos</a></div>
     <section class="container detail-intro">
       <div class="detail-heading">
-        <p class="eyebrow">GRUPO ${escapar(projeto.numero)} · TCC 2026</p>
+        <p class="eyebrow">TURMA ${escapar(projeto.turma)} · GRUPO ${escapar(projeto.numero)} · TCC 2026</p>
         <h1>${escapar(projeto.nome)}<span class="accent">.</span></h1>
         <p class="detail-full-name">${escapar(projeto.nomeCompleto)}</p>
         <p class="detail-summary">${escapar(projeto.resumo)}</p>
+        <p class="detail-advisor">Orientação: <strong>Prof. ${escapar(projeto.orientador || 'Não informado')}</strong></p>
       </div>
       ${logoProjeto(projeto, 'detalhe')}
     </section>
@@ -182,7 +201,7 @@ function montarProjeto() {
 
     <section class="section team-section">
       <div class="container">
-        <div class="section-heading"><div><p class="eyebrow">EQUIPE · GRUPO ${escapar(projeto.numero)}</p><h2>Integrantes<span class="accent">.</span></h2></div></div>
+        <div class="section-heading"><div><p class="eyebrow">EQUIPE · TURMA ${escapar(projeto.turma)} · GRUPO ${escapar(projeto.numero)}</p><h2>Integrantes<span class="accent">.</span></h2></div></div>
         <div class="team-grid">${(projeto.integrantes || []).map(integranteCard).join('')}</div>
       </div>
     </section>
