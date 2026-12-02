@@ -26,15 +26,18 @@ window.DADOS_SITE = {
       "numero": "01",
       "nome": "Lumi",
       "nomeCompleto": "Sistema para gestão de sala de leitura e experiência do leitor",
-      "resumo": "Organização do acervo e acesso facilitado aos livros da sala de leitura.",
-      "introducao": [
-        "Este projeto trata-se do desenvolvimento de um software para a sala de leitura da escola, com o objetivo de informatizar a consulta e a organização do acervo de livros. O sistema será desenvolvido para centralizar as informações das obras disponíveis, facilitando o acesso dos alunos e o gerenciamento da sala de leitura.",
-        "O software busca solucionar dificuldades relacionadas à localização e à consulta das informações dos livros, que podem tornar o processo de busca demorado e pouco eficiente. Com a implantação do projeto, será possível tornar esse processo mais organizado e facilitar o acesso às obras disponíveis no acervo.",
-        "A implantação do projeto é importante por proporcionar maior praticidade na consulta e no gerenciamento dos livros, além de contribuir para o incentivo à leitura. Entre os benefícios esperados estão a redução do tempo de busca, o acesso facilitado às informações do acervo e o auxílio na organização da sala de leitura.",
-        "Os principais usuários do sistema serão os alunos da escola e os responsáveis pela sala de leitura. Os alunos poderão consultar as obras disponíveis, enquanto os responsáveis poderão utilizar o software como ferramenta de apoio à organização e ao gerenciamento do acervo.",
-        "Para fundamentar o desenvolvimento do projeto, será realizado um levantamento de requisitos junto aos usuários da sala de leitura, buscando identificar suas necessidades e os principais problemas encontrados no processo atual. A partir dessas informações, serão definidas as funcionalidades necessárias para o desenvolvimento do sistema.",
-        "O software será implantado na sala de leitura da escola, onde será disponibilizado para utilização dos alunos e dos responsáveis pelo espaço. Dessa forma, espera-se que a solução contribua para uma gestão mais organizada do acervo e facilite o acesso dos estudantes aos livros disponíveis."
-      ],
+      "resumo": "Sistema para organizar o acervo da sala de leitura e aproximar os estudantes por meio de avaliações, resenhas, recomendações e interação entre leitores.",
+"introducao": [
+  "Este projeto trata-se do desenvolvimento de um software para a sala de leitura da escola, com o objetivo de informatizar a consulta e a organização do acervo de livros, além de promover um ambiente digital de interação entre os leitores. O sistema será desenvolvido para centralizar as informações das obras disponíveis, facilitando o acesso dos alunos e o gerenciamento da sala de leitura, ao mesmo tempo em que conecta a comunidade escolar em torno do hábito de ler.",
+
+  "O software busca solucionar dificuldades relacionadas à localização e à consulta das informações dos livros, que podem tornar o processo de busca demorado e pouco eficiente, bem como a falta de espaços para troca de experiências literárias entre os estudantes. Com a implantação do projeto, será possível tornar a busca mais organizada, facilitar o acesso às obras disponíveis no acervo e estimular a recomendação de livros entre os próprios alunos.",
+
+  "A implantação do projeto é importante por proporcionar maior praticidade na consulta e no gerenciamento dos livros, além de contribuir diretamente para o incentivo à leitura por meio do engajamento social. Como grande diferencial da plataforma, o sistema contará com recursos de interação entre os leitores, incluindo avaliações e resenhas de obras, funcionalidades de rede social literária e chat em tempo real para discussão e troca de indicações. Entre os benefícios esperados estão a redução do tempo de busca, o acesso facilitado às informações do acervo, o fortalecimento da comunidade leitora e o auxílio na organização da sala de leitura.",
+
+  "Os principais usuários do sistema serão os alunos da escola e os responsáveis pela sala de leitura. Os alunos poderão consultar as obras disponíveis, avaliar os livros lidos e interagir com outros estudantes por meio da rede social e do chat em tempo real, enquanto os responsáveis poderão utilizar o software como ferramenta de apoio à organização, moderação e gerenciamento do acervo.",
+
+  "O software será implantado na sala de leitura da escola, onde será disponibilizado para utilização dos alunos e dos responsáveis pelo espaço. Dessa forma, espera-se que a solução contribua para uma gestão mais organizada do acervo, facilite o acesso dos estudantes aos livros disponíveis e transforme a sala de leitura em um ambiente mais colaborativo, dinâmico e participativo."
+],
       "logo": "assets/img/projetos/lumi/logo.webp",
       "cor": "lumi",
       "prints": [],
@@ -244,40 +247,52 @@ window.DADOS_SITE = {
       "numero": "01",
       "nome": "CooPera",
       "nomeCompleto": "Plataforma de Gestão Corporativa",
-      "resumo": "Plataforma multiplataforma para organizar equipes, tarefas, reuniões, comunicação e jornada de trabalho.",
-      "introducao": [
-        "O CooPera é um software multiplataforma (Web e Mobile) desenvolvido para centralizar e otimizar a gestão de equipes, tarefas, reuniões e jornada de trabalho no ambiente corporativo. Por meio de um painel interativo em formato de agenda, o sistema organiza prioridades diárias e estimula o engajamento com gamificação opcional por metas.",
-        "A solução integra Ponto Eletrônico auditável por biometria e geolocalização (raio de 50 metros da sede), chat interno em tempo real com compartilhamento de arquivos e monitoramento anônimo de bem-estar e saúde ocupacional, promovendo maior transparência, comunicação e produtividade nas empresas."
-      ],
+      "resumo": "Plataforma web e mobile para organização de tarefas, equipes, reuniões, comunicação interna e atividades pessoais.",
+"introducao": [
+  "O presente documento apresenta o manual técnico do software organizacional empresarial e pessoal CooPera, desenvolvido como Trabalho de Conclusão de Curso do Ensino Médio Integrado ao Curso Técnico em Desenvolvimento de Sistemas da Etec João Belarmino, localizada na cidade de Amparo – SP. O sistema foi idealizado com a finalidade de auxiliar empresas e colaboradores no gerenciamento de tarefas, organização de equipes, comunicação interna e acompanhamento das atividades realizadas dentro do ambiente corporativo.",
+
+  "O desenvolvimento do projeto teve como foco a centralização de recursos empresariais em uma única plataforma, permitindo maior controle organizacional, produtividade e praticidade para os usuários. Além disso, o sistema contempla funcionalidades voltadas ao gerenciamento de reuniões, ocorrências, bem-estar dos colaboradores e organização pessoal.",
+
+  "No desenvolvimento da aplicação, foram utilizadas tecnologias modernas amplamente empregadas no mercado de desenvolvimento de software. O back-end foi construído utilizando Node.js com TypeScript, tendo o NestJS como framework principal da API, além da utilização do TypeORM para comunicação com o banco de dados PostgreSQL. Também foram utilizados JWT e Passport para autenticação de usuários, bcrypt para criptografia de senhas e bibliotecas auxiliares para validação e organização da aplicação.",
+
+  "O front-end mobile foi desenvolvido utilizando React Native com Expo, juntamente com Expo Router, React 19 e TypeScript, proporcionando maior desempenho, organização estrutural e compatibilidade com dispositivos móveis. O banco de dados do sistema foi estruturado em PostgreSQL, contendo tabelas voltadas ao gerenciamento empresarial, como informações de funcionários, empresas, tarefas, reuniões, setores e cargos.",
+
+  "A proposta do software é oferecer uma experiência simples e intuitiva, centralizando informações relevantes sobre tarefas e gerenciamento. A plataforma organiza o fluxo entre cadastro, login, criação de perfis, criação de equipes e atribuições de tarefas, garantindo maior clareza e eficiência no processo de comunicação e organização individual e coletiva."
+],
       "logo": "assets/img/projetos/coopera/logo.png",
       "cor": "coopera",
       "prints": [],
       "video": "",
       "integrantes": [
         {
-          "nome": "Ivy Conti Rank",
-          "email": "ivyconti69@gmail.com",
-          "foto": "assets/img/projetos/coopera/integrantes/ivy-conti-rank.webp"
-        },
-        {
-          "nome": "Amadeu Turolla Cardoso Bragiatto",
-          "email": "amadeu.turolla7@gmail.com",
-          "foto": "assets/img/projetos/coopera/integrantes/amadeu-turolla.webp"
-        },
-        {
           "nome": "Alanis Mendes Motta",
+          "funcao": "Banco de Dados e auxiliar na documentação",
           "email": "alanismendes.tt@gmail.com",
           "foto": "assets/img/projetos/coopera/integrantes/alanis-mendes.webp"
         },
         {
-          "nome": "Pedro Henrique Yuuki Sinhor",
-          "email": "pedro.yuuki96@gmail.com",
-          "foto": "assets/img/projetos/coopera/integrantes/pedro-yuuki.webp"
+          "nome": "Amadeu Turolla Cardoso Bragiatto",
+          "funcao": "Desenvolvedor principal",
+          "email": "amadeu.turolla7@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/amadeu-turolla.webp"
         },
         {
           "nome": "Beatriz Sochan Gomes",
+          "funcao": "Líder, diário de bordo, responsável pela idealização do software e protótipos de telas pelo Figma",
           "email": "sochanbia@gmail.com",
           "foto": "assets/img/projetos/coopera/integrantes/beatriz-sochan.webp"
+        },
+        {
+          "nome": "Ivy Conti Rank",
+          "funcao": "Documentação e auxiliar na prototipagem das telas (Figma)",
+          "email": "ivyconti69@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/ivy-conti-rank.webp"
+        },
+        {
+          "nome": "Pedro Henrique Yuuki Sinhor",
+          "funcao": "Desenvolvedor auxiliar",
+          "email": "pedro.yuuki96@gmail.com",
+          "foto": "assets/img/projetos/coopera/integrantes/pedro-yuuki.webp"
         }
       ]
     },
@@ -297,7 +312,7 @@ window.DADOS_SITE = {
         "Entre seus principais recursos estão o assistente de Inteligência Artificial Argos IA, a geração de relatórios, a exportação de dados em CSV, os resumos semanais, os alertas por e-mail e o modo demonstração com dados fictícios. O sistema também utiliza mecanismos de autenticação, autorização OAuth, proteção de dados e medidas de segurança para garantir maior confiabilidade aos usuários.",
         "Esta documentação apresenta os requisitos, as tecnologias, a arquitetura, o banco de dados, as medidas de segurança e o funcionamento das principais telas do Eyesight. Seu objetivo é servir como referência para a utilização, manutenção e compreensão do sistema."
       ],
-      "logo": "assets/img/projetos/eyesight/logo.jpeg",
+      "logo": "assets/img/projetos/eyesight/logo.webp",
       "cor": "eyesight",
       "prints": [],
       "video": "",
