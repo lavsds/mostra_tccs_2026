@@ -418,26 +418,31 @@ window.DADOS_SITE = {
       "integrantes": [
         {
           "nome": "Caio Gomes dos Santos Lopes",
+          "funcao": "Design do jogo e marketing",
           "email": "caioglopes008@gmail.com",
           "foto": "assets/img/projetos/decibells/integrantes/gabriel-tavares.webp"
         },
         {
           "nome": "Gabriel Aparecido de Almeida",
+          "funcao": "Modelagem e animação 3D",
           "email": "gabrielapalmeida8@gmail.com",
           "foto": "assets/img/projetos/decibells/integrantes/gabriel-paschoali.webp"
         },
         {
           "nome": "Gabriel Henrique Paschoali",
+          "funcao": "Programação principal e desenvolvimento",
           "email": "paschoaligabrielhenrique@gmail.com",
           "foto": "assets/img/projetos/decibells/integrantes/caio-gomes.webp"
         },
         {
           "nome": "Gabriel Tavares Mendonça",
+          "funcao": "Desenvolvimento sonoro e apoio geral",
           "email": "gabielmendonca@gmail.com",
           "foto": "assets/img/projetos/decibells/integrantes/halley-santos.webp"
         },
         {
           "nome": "Halley Santos Luz",
+          "funcao": "Líder, Documentação e programação auxiliar",
           "email": "santosluzhalley@gmail.com",
           "foto": "assets/img/projetos/decibells/integrantes/gabriel-aparecido.webp"
         }
